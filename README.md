@@ -1,8 +1,8 @@
-# Historical Seismic Waveform Retrieval and Visualisation Using GEOFON
+# Historical Seismic Waveform Retrieval for Kenyan seismic stations Using GEOFON
 
 ## Overview
 
-This project explores the retrieval and visualisation of historical seismic waveform data from the GEOFON seismic network using the FDSN Web Services.
+This project explores the retrieval of historical seismic waveform data from Kenyan seismic stations from the GEOFON seismic network using the FDSN Web Services.
 
 The workflow focuses on five seismic stations in Kenya: KIBK, KMBO, LODK, MNAI and NAI. Historical waveform availability was examined before retrieving selected 24-hour waveform windows for inspection and visualisation.
 
