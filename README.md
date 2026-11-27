@@ -1,4 +1,4 @@
-# Historical Seismic Waveform Retrieval for Kenyan seismic stations Using GEOFON
+# Historical Seismic Waveform Retrieval for Kenyan Seismic Stations Using GEOFON
 
 ## Overview
 
