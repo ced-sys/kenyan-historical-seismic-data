@@ -64,15 +64,6 @@ geofon-historical-seismic-data/
 
 The repository contains waveform visualisations for the five selected stations. The availability records document the historical data coverage returned by the GEOFON service.
 
-**Note:** Availability records describe waveform data availability, not the number of earthquake events. Event detection and seismic event classification have not yet been performed in this workflow.
-
-## Future Work
-
-- Systematic waveform quality assessment.
-- Signal preprocessing and filtering.
-- STA/LTA-based seismic event detection.
-- Candidate event extraction and validation.
-- Cross-station comparison.
 
 ## Data Source
 
