@@ -1,0 +1,41 @@
+# Raw seismic waveform files
+*.mseed
+raw_waveforms/
+
+# Python environments
+venv/
+seis_env/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+# External cloned repository
+fdsnwsscripts/
+
+# Unrelated research experiments
+archive_inventory/
+isc-gem/
+trails/
+
+# Other seismic experiments
+events_*.csv
+events_map.png
+all-station_*.xml
+stations_y1.csv
+get_events.py
+get_stations.py
+
+# Screenshots and temporary downloads
+Screenshot*.png
+fdsnwssws-*.png
+fdsnwsscripts/
+# Large GEOFON availability inventory
+inventory/station_availability/KMBO_availability.txt
