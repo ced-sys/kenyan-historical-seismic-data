@@ -69,10 +69,6 @@ The generated figures are stored in `results/waveform_plots/`.
 
 This project documents historical waveform availability investigation, data retrieval, waveform inspection and visualisation.
 
-It does not yet implement automated earthquake detection, event classification, phase picking or seismic source analysis.
-
-These activities are potential extensions of the workflow.
-
 ## 6. Software and Services
 
 - **GEOFON FDSN Web Services:** Waveform availability and data retrieval.
