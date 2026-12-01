@@ -20,7 +20,6 @@ The workflow focuses on five seismic stations in Kenya: KIBK, KMBO, LODK, MNAI a
 | GE | KIBK | 2012-01-01 |
 | GE | KMBO | 1996-01-01 |
 | GE | LODK | 2012-01-01 |
-| GE | MNAI | 2007-01-01 |
 | GE | NAI | 1995-05-01 |
 
 Each retrieval covers a 24-hour period.
