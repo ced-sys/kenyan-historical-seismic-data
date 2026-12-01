@@ -7,7 +7,6 @@ The study began by identifying five seismic stations within the GEOFON network:
 - GE.KIBK
 - GE.KMBO
 - GE.LODK
-- GE.MNAI
 - GE.NAI
 
 Historical waveform availability was queried through the GEOFON FDSN Availability Web Service.
@@ -27,7 +26,6 @@ The selected retrieval periods were:
 | KIBK | 2012-01-01 00:00 | 2012-01-02 00:00 |
 | KMBO | 1996-01-01 00:00 | 1996-01-02 00:00 |
 | LODK | 2012-01-01 00:00 | 2012-01-02 00:00 |
-| MNAI | 2007-01-01 00:00 | 2007-01-02 00:00 |
 | NAI | 1995-05-01 00:00 | 1995-05-02 00:00 |
 
 The network was specified as `GE`. Wildcard selections were used for location and channel codes to request the available channels for each station during the selected periods.
