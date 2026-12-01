@@ -2,7 +2,7 @@ from pathlib import Path
 from obspy import read
 import matplotlib.pyplot as plt
 
-DATA_DIR = Path("raw_waveforms")
+DATA_DIR = Path("data/waveforms")
 OUTPUT_DIR = Path("waveform_plots")
 
 OUTPUT_DIR.mkdir(exist_ok=True)

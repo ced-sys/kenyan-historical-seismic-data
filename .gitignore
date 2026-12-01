@@ -39,3 +39,11 @@ fdsnwssws-*.png
 fdsnwsscripts/
 # Large GEOFON availability inventory
 inventory/station_availability/KMBO_availability.txt
+# Downloaded waveform data and generated plots
+data/waveforms/*.mseed
+
+# External repositories
+fdsnws_scripts/
+
+# Temporary office lock files
+.~lock.*
